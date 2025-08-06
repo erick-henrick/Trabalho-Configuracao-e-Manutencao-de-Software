@@ -7,7 +7,5 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 Run `npm install` for install all dependencies in package.json in your project.
 
 ## Membros da Equipe
-• Ana Beatriz Melo
-• Bernardo Nunes
 • Erick Enrick
-• Sameque lucas
+
