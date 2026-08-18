@@ -215,4 +215,4 @@ Para dúvidas ou sugestões sobre o projeto:
 
 ---
 
-**Desenvolvido com ❤️ como trabalho acadêmico de Configuração e Manutenção de Software**
+**Desenvolvido como trabalho acadêmico de Configuração e Manutenção de Software**
